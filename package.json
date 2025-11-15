@@ -1,0 +1,30 @@
+{
+	"name": "json-extract-cli",
+	"version": "1.0.0",
+	"description": "Extract a nested JSON value using a dot-path",
+	"license": "MIT",
+	"type": "module",
+	"bin": {
+		"json-extract": "./cli.js"
+	},
+	"engines": {
+		"node": ">=18"
+	},
+	"scripts": {
+		"test": "node cli.js --help"
+	},
+	"keywords": [
+		"json",
+		"extract",
+		"cli",
+		"nested",
+		"dot-path",
+		"get",
+		"value",
+		"parse"
+	],
+	"files": [
+		"cli.js",
+		"lib"
+	]
+}
